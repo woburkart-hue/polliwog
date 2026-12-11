@@ -1,7 +1,7 @@
 body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
 
 .hero-small {
-  height: 10vh;
+  height: 20vh;
   background-color: #99C733; /* = Hintergrundfarbe deines Bildes */
   display: flex;
   justify-content: center;
