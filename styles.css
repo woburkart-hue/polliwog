@@ -2,7 +2,7 @@ body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
 
 
 .hero-small {
-  height: 20vh;               /* Logo-Bereich bleibt 20vh */
+  height: 10vh;               /* Logo-Bereich bleibt 20vh */
   background-color: #99C733;
   display: flex;
   justify-content: center;
