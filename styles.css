@@ -10,7 +10,7 @@ body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
 }
 
 .hero-small img {
-    height: 10vh;
+    height: 12vh;
     width: auto;
     max-width: 90%;
     object-fit: contain;
