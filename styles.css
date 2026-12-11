@@ -1,23 +1,22 @@
 body { margin:0; font-family:sans-serif; color:#333; } /* kein oberer Rand! */
 
-
 .hero-small {
-  height: 10vh;               /* Logo-Bereich bleibt 20vh */
+  height: 10vh;
   background-color: #99C733;
   display: flex;
   justify-content: center;
   align-items: center;
-  overflow: visible;          /* Logo darf über den Header hinausragen */
-  position: relative;
-  z-index: 2;
+  overflow: hidden;
 }
 
 .hero-small img {
-  height: 20vh;               /* Logo behält seine ursprüngliche Höhe */
+  height: 100%;
   width: auto;
+  max-width: 90%;
   object-fit: contain;
   display: block;
 }
+
 
 header {
   height: 10vh;
